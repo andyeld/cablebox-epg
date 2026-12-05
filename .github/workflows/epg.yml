@@ -26,6 +26,10 @@ jobs:
         run: |
           python build_epg.py
 
+      - name: Validate generated EPG
+        run: |
+          python -c "import gzip, xml.etree.ElementTree as ET; ET.parse(gzip.open('epg.xml.gz', 'rb'))"
+
       - name: Deploy to Release Branch
         run: |
           git config --global user.name "github-actions[bot]"
