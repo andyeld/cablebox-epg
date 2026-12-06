@@ -9,7 +9,7 @@ https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/
 
 
 
-#EXTINF:-1 tvg-name="Fox Weather" tvg-id="6a1610bebdf296985fd95603-6351b29cb940534786b2ec17" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fox-weather-us.png" group-title="Weather",Fox Weather
+#EXTINF:-1 tvg-name="Fox Weather" tvg-id="0838d5ccb1d5564d98fb804ab314c85e" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fox-weather-us.png" group-title="Weather",Fox Weather
 https://247wlive.foxweather.com/stream/index.m3u8
 
 #EXTINF:-1 channel-id="samsung-CABC23000223U" tvg-id="I505.10170.schedulesdirect.org" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABC23000223U_20230222T042958SQUARE.png_20230222042958.png" group-title="News & Opinion" , The Weather Network
