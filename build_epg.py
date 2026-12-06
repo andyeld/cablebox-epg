@@ -13,6 +13,7 @@ SOURCES = [
     ('pluto_ca.xml.gz',   'https://i.mjh.nz/PlutoTV/ca.xml.gz'),
     ('samsung_us.xml.gz', 'https://i.mjh.nz/SamsungTVPlus/us.xml.gz'),
     ('samsung_gb.xml.gz', 'https://i.mjh.nz/SamsungTVPlus/gb.xml.gz'),
+    ('samsung_in.xml.gz', 'https://i.mjh.nz/SamsungTVPlus/in.xml.gz'),
     ('plex_us.xml.gz',    'https://i.mjh.nz/Plex/us.xml.gz'),
     ('plex_ca.xml.gz',    'https://i.mjh.nz/Plex/ca.xml.gz'),
     ('epgtalk.xml.gz',    'https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/guide.xml.gz'),
