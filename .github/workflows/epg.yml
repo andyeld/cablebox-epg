@@ -1,6 +1,9 @@
 name: Generate Daily EPG
 
 on:
+  push:
+    branches:
+      - main
   schedule:
     # Run daily at 08:00 UTC (3:00 AM EST)
     - cron: '0 8 * * *'
