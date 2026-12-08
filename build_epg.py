@@ -2,6 +2,11 @@ import os, gzip, re, time, urllib.request
 from datetime import datetime, timezone
 from xml.sax.saxutils import escape, quoteattr
 from epg_time import adjust_programme_times, generate_continuous_programmes
+from xumo_epg import (
+    REUTERS_GUIDE_ID,
+    REUTERS_GUIDE_TITLE,
+    fetch_reuters_programmes,
+)
 
 BASE_DIR  = os.path.dirname(os.path.abspath(__file__))
 CACHE_DIR = os.path.join(BASE_DIR, 'cache')
@@ -99,6 +104,10 @@ matched_count = 0
 unmatched = []
 
 for ch in channels:
+    if ch['tvg_id'] == REUTERS_GUIDE_ID:
+        unmatched.append(ch)
+        continue
+
     chosen_id = None
     if ch['tvg_id'] and ch['tvg_id'] in channel_source_map:
         chosen_id = ch['tvg_id']
@@ -143,6 +152,16 @@ for guide_id, guide_title in CONTINUOUS_GUIDES.items():
             datetime.now(timezone.utc),
         )
     )
+
+print("\nFetching Reuters Now schedule from Xumo...")
+reuters_programmes = fetch_reuters_programmes()
+channels_xml.append(
+    f'  <channel id={quoteattr(REUTERS_GUIDE_ID)}>\n'
+    f'    <display-name>{escape(REUTERS_GUIDE_TITLE)}</display-name>\n'
+    '  </channel>'
+)
+programmes_xml.extend(reuters_programmes)
+print(f"Loaded {len(reuters_programmes)} Reuters Now listings.")
 
 t0 = time.time()
 prog_regex = re.compile(r'(<programme\s+[^>]*channel="([^"]+)"[^>]*>.*?</programme>)', re.DOTALL)

@@ -4,11 +4,13 @@ Automated cloud EPG compiler for the Raspberry Pi CableBox setup.
 
 ### How it Works
 1. Runs daily at 08:00 UTC (3:00 AM EST) via GitHub Actions.
-2. Downloads multi-network XMLTV sources (Pluto, Samsung TV Plus, Plex, Roku, EPGTalk, epg.pw).
+2. Downloads multi-network XMLTV sources (Pluto, Samsung TV Plus, Plex, Roku, EPGTalk, epg.pw) and Reuters Now listings from Xumo.
 3. Indexes and filters listings specifically for the master 248-channel IPTV lineup, which matches the connected Kodi box's current channel names.
 4. Compiles and compresses the output into `epg.xml.gz` on the `release` branch.
 
 The playlist's Tampa stream is **Tampa Bay 28+ News**, a continuous local news/weather stream, not the main ABC WFTS broadcast. Its separate EPG ID (`TampaBay28Plus.us`) gets a continuous "Tampa Bay 28+ News" listing because the available XMLTV sources do not provide a detailed 28+ schedule. The WFTS ABC network schedule remains separate.
+
+Reuters Now uses Xumo's live schedule API, matched by its stable channel ID (`99951197`) and published under the playlist/XMLTV ID `ReutersNow.us`. The builder includes the seven-day schedule and removes entries repeated across overlapping API pages.
 
 ### Direct EPG Feed URL for Kodi:
 ```
