@@ -1,6 +1,7 @@
 import re
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
+from xml.sax.saxutils import escape, quoteattr
 
 
 WFTS_XMLTV_ID = '468990'
@@ -35,3 +36,33 @@ def adjust_programme_times(programme_xml, channel_id):
     if count == 0:
         raise ValueError('WFTS programme has no XMLTV start/stop timestamp')
     return adjusted
+
+
+def generate_continuous_programmes(channel_id, title, now, days=14):
+    if now.tzinfo is None:
+        raise ValueError('The current time must include a timezone')
+    if days < 1:
+        raise ValueError('The guide must cover at least one day')
+
+    start_of_day = now.astimezone(timezone.utc).replace(
+        hour=0,
+        minute=0,
+        second=0,
+        microsecond=0,
+    )
+    escaped_title = escape(title)
+    escaped_channel_id = quoteattr(channel_id)
+    programmes = []
+
+    for day in range(days):
+        start = start_of_day + timedelta(days=day)
+        stop = start + timedelta(days=1)
+        programmes.append(
+            f'<programme start="{start.strftime("%Y%m%d%H%M%S")} +0000" '
+            f'stop="{stop.strftime("%Y%m%d%H%M%S")} +0000" '
+            f'channel={escaped_channel_id}>'
+            f'<title lang="en">{escaped_title}</title>'
+            '</programme>'
+        )
+
+    return programmes

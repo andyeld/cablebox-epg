@@ -8,7 +8,7 @@ Automated cloud EPG compiler for the Raspberry Pi CableBox setup.
 3. Indexes and filters listings specifically for the master 248-channel IPTV lineup, which matches the connected Kodi box's current channel names.
 4. Compiles and compresses the output into `epg.xml.gz` on the `release` branch.
 
-WFTS (ABC 28 Tampa Bay, XMLTV ID `468990`) source times are 13 hours ahead of Tampa wall time. The builder converts the corrected local schedule to UTC, accounting for Eastern Time daylight saving.
+The playlist's Tampa stream is **Tampa Bay 28+ News**, a continuous local news/weather stream, not the main ABC WFTS broadcast. Its separate EPG ID (`TampaBay28Plus.us`) gets a continuous "Tampa Bay 28+ News" listing because the available XMLTV sources do not provide a detailed 28+ schedule. The WFTS ABC network schedule remains separate.
 
 ### Direct EPG Feed URL for Kodi:
 ```

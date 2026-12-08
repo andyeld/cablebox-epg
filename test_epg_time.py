@@ -1,6 +1,8 @@
 import unittest
+from datetime import datetime, timezone
+from xml.etree import ElementTree
 
-from epg_time import adjust_programme_times
+from epg_time import adjust_programme_times, generate_continuous_programmes
 
 
 class AdjustProgrammeTimesTests(unittest.TestCase):
@@ -38,6 +40,30 @@ class AdjustProgrammeTimesTests(unittest.TestCase):
 
         with self.assertRaises(ValueError):
             adjust_programme_times(programme, '468990')
+
+    def test_generates_a_continuous_news_guide_in_utc(self):
+        programmes = generate_continuous_programmes(
+            'TampaBay28Plus.us',
+            'Tampa Bay 28+ News',
+            datetime(2026, 12, 8, 3, 41, tzinfo=timezone.utc),
+            days=2,
+        )
+
+        first = ElementTree.fromstring(programmes[0])
+        second = ElementTree.fromstring(programmes[1])
+        self.assertEqual(len(programmes), 2)
+        self.assertEqual(first.get('start'), '20261208000000 +0000')
+        self.assertEqual(first.get('stop'), second.get('start'))
+        self.assertEqual(first.get('channel'), 'TampaBay28Plus.us')
+        self.assertEqual(first.findtext('title'), 'Tampa Bay 28+ News')
+
+    def test_rejects_naive_time_for_continuous_guide(self):
+        with self.assertRaises(ValueError):
+            generate_continuous_programmes(
+                'TampaBay28Plus.us',
+                'Tampa Bay 28+ News',
+                datetime(2026, 12, 8),
+            )
 
 
 if __name__ == '__main__':

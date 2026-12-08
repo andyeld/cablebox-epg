@@ -1,11 +1,15 @@
 import os, gzip, re, time, urllib.request
+from datetime import datetime, timezone
 from xml.sax.saxutils import escape, quoteattr
-from epg_time import adjust_programme_times
+from epg_time import adjust_programme_times, generate_continuous_programmes
 
 BASE_DIR  = os.path.dirname(os.path.abspath(__file__))
 CACHE_DIR = os.path.join(BASE_DIR, 'cache')
 M3U_PATH  = os.path.join(BASE_DIR, 'IPTV_Playlist_master_248.m3u')
 OUT_GZ    = os.path.join(BASE_DIR, 'epg.xml.gz')
+CONTINUOUS_GUIDES = {
+    'TampaBay28Plus.us': 'Tampa Bay 28+ News',
+}
 
 os.makedirs(CACHE_DIR, exist_ok=True)
 
@@ -125,6 +129,20 @@ for src_id, m3u_list in source_to_m3u.items():
             f'    <display-name>{escape(m3u_title)}</display-name>\n'
             '  </channel>'
         )
+
+for guide_id, guide_title in CONTINUOUS_GUIDES.items():
+    channels_xml.append(
+        f'  <channel id={quoteattr(guide_id)}>\n'
+        f'    <display-name>{escape(guide_title)}</display-name>\n'
+        '  </channel>'
+    )
+    programmes_xml.extend(
+        generate_continuous_programmes(
+            guide_id,
+            guide_title,
+            datetime.now(timezone.utc),
+        )
+    )
 
 t0 = time.time()
 prog_regex = re.compile(r'(<programme\s+[^>]*channel="([^"]+)"[^>]*>.*?</programme>)', re.DOTALL)
