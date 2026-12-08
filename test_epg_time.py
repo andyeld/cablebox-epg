@@ -4,7 +4,7 @@ from epg_time import adjust_programme_times
 
 
 class AdjustProgrammeTimesTests(unittest.TestCase):
-    def test_shifts_wfts_start_and_stop_across_midnight(self):
+    def test_converts_winter_wfts_schedule_to_utc_across_midnight(self):
         programme = (
             '<programme start="20261208091500 +0000" '
             'stop="20261208121500 +0000" channel="468990">'
@@ -13,8 +13,20 @@ class AdjustProgrammeTimesTests(unittest.TestCase):
 
         adjusted = adjust_programme_times(programme, '468990')
 
-        self.assertIn('start="20261207201500 +0000"', adjusted)
-        self.assertIn('stop="20261207231500 +0000"', adjusted)
+        self.assertIn('start="20261208011500 +0000"', adjusted)
+        self.assertIn('stop="20261208041500 +0000"', adjusted)
+
+    def test_accounts_for_daylight_saving_time(self):
+        programme = (
+            '<programme start="20260714091500 +0000" '
+            'stop="20260714121500 +0000" channel="468990">'
+            '<title>Live: NFL Football</title></programme>'
+        )
+
+        adjusted = adjust_programme_times(programme, '468990')
+
+        self.assertIn('start="20260714001500 +0000"', adjusted)
+        self.assertIn('stop="20260714031500 +0000"', adjusted)
 
     def test_leaves_other_channels_unchanged(self):
         programme = '<programme start="20261208091500 +0000" channel="other"></programme>'

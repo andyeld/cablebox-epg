@@ -1,9 +1,11 @@
 import re
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
 
 WFTS_XMLTV_ID = '468990'
-WFTS_TIME_SHIFT_HOURS = 13
+WFTS_SCHEDULE_TIME_AHEAD_HOURS = 13
+WFTS_TIME_ZONE = ZoneInfo('America/New_York')
 
 _XMLTV_TIME_ATTRIBUTE = re.compile(r'(?P<prefix>(?:start|stop)=")(?P<timestamp>[^"]+)"')
 _XMLTV_TIMESTAMP = re.compile(r'(?P<datetime>\d{14})(?P<timezone>\s*[+-]\d{4})?')
@@ -19,12 +21,13 @@ def adjust_programme_times(programme_xml, channel_id):
         if not parsed:
             raise ValueError(f'Unsupported WFTS XMLTV timestamp: {timestamp}')
 
-        shifted = datetime.strptime(parsed.group('datetime'), '%Y%m%d%H%M%S')
-        shifted -= timedelta(hours=WFTS_TIME_SHIFT_HOURS)
+        source_time = datetime.strptime(parsed.group('datetime'), '%Y%m%d%H%M%S')
+        local_time = source_time - timedelta(hours=WFTS_SCHEDULE_TIME_AHEAD_HOURS)
+        shifted = local_time.replace(tzinfo=WFTS_TIME_ZONE).astimezone(timezone.utc)
         return (
             match.group('prefix')
             + shifted.strftime('%Y%m%d%H%M%S')
-            + (parsed.group('timezone') or '')
+            + ' +0000'
             + '"'
         )
 
