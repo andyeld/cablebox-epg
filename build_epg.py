@@ -1,5 +1,6 @@
 import os, gzip, re, time, urllib.request
 from xml.sax.saxutils import escape, quoteattr
+from epg_time import adjust_programme_times
 
 BASE_DIR  = os.path.dirname(os.path.abspath(__file__))
 CACHE_DIR = os.path.join(BASE_DIR, 'cache')
@@ -138,15 +139,15 @@ for fpath in source_files:
             if src_cid in source_to_m3u:
                 for m3u_key, _ in source_to_m3u[src_cid]:
                     if m3u_key == src_cid:
-                        programmes_xml.append(full_prog)
+                        programme = full_prog
                     else:
-                        aliased = re.sub(
+                        programme = re.sub(
                             r'channel="[^"]+"',
                             f'channel={quoteattr(m3u_key)}',
                             full_prog,
                             count=1
                         )
-                        programmes_xml.append(aliased)
+                    programmes_xml.append(adjust_programme_times(programme, m3u_key))
     except Exception as e:
         print(f"   Error parsing {fname}: {e}")
 

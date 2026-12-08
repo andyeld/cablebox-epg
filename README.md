@@ -8,6 +8,8 @@ Automated cloud EPG compiler for the Raspberry Pi CableBox setup.
 3. Indexes and filters listings specifically for the master 248-channel IPTV lineup, which matches the connected Kodi box's current channel names.
 4. Compiles and compresses the output into `epg.xml.gz` on the `release` branch.
 
+WFTS (ABC 28 Tampa Bay, XMLTV ID `468990`) timestamps are shifted 13 hours earlier to match the station's local schedule.
+
 ### Direct EPG Feed URL for Kodi:
 ```
 https://raw.githubusercontent.com/andyeld/cablebox-epg/release/epg.xml.gz
