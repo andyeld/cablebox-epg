@@ -61,8 +61,8 @@ if players:
     clear_epg_scan_markers()
     print('Playback is active; guide refresh markers cleared without interrupting playback.')
     notification_message = (
-        f'EPG file updated with {len(build_result["programmes_xml"])} listings. '
-        'Guide refresh will complete when playback stops.'
+        f'EPG updated: {len(build_result["programmes_xml"])} listings. '
+        'Playback continues; guide entries refresh on demand.'
     )
 else:
     kodi_rpc('Addons.SetAddonEnabled', {
