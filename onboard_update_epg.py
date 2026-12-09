@@ -14,7 +14,10 @@ os.environ['EPG_PLAYLIST'] = '/storage/IPTV_Playlist.m3u'
 os.environ['EPG_OUTPUT'] = '/storage/epg.xml.gz'
 sys.path.insert(0, BUILDER_DIR)
 
-runpy.run_path(os.path.join(BUILDER_DIR, 'build_epg.py'), run_name='__main__')
+build_result = runpy.run_path(
+    os.path.join(BUILDER_DIR, 'build_epg.py'),
+    run_name='__main__',
+)
 
 
 def kodi_rpc(method, params=None):
@@ -57,6 +60,10 @@ if not isinstance(players, list):
 if players:
     clear_epg_scan_markers()
     print('Playback is active; guide refresh markers cleared without interrupting playback.')
+    notification_message = (
+        f'EPG file updated with {len(build_result["programmes_xml"])} listings. '
+        'Guide refresh will complete when playback stops.'
+    )
 else:
     kodi_rpc('Addons.SetAddonEnabled', {
         'addonid': 'pvr.iptvsimple',
@@ -79,3 +86,13 @@ else:
     if last_error:
         raise RuntimeError('Could not re-enable IPTV Simple after guide refresh') from last_error
     print('IPTV Simple reloaded from the freshly generated local guide.')
+    notification_message = (
+        f'EPG updated: {len(build_result["programmes_xml"])} listings are ready.'
+    )
+
+kodi_rpc('GUI.ShowNotification', {
+    'title': 'EPG Updated',
+    'message': notification_message,
+    'displaytime': 8000,
+})
+print('Kodi displayed the EPG update notification.')
