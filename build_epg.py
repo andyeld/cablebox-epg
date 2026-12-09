@@ -13,9 +13,12 @@ from xumo_epg import (
 )
 
 BASE_DIR  = os.path.dirname(os.path.abspath(__file__))
-CACHE_DIR = os.path.join(BASE_DIR, 'cache')
-M3U_PATH  = os.path.join(BASE_DIR, 'IPTV_Playlist_master_248.m3u')
-OUT_GZ    = os.path.join(BASE_DIR, 'epg.xml.gz')
+CACHE_DIR = os.environ.get('EPG_CACHE_DIR', os.path.join(BASE_DIR, 'cache'))
+M3U_PATH  = os.environ.get(
+    'EPG_PLAYLIST',
+    os.path.join(BASE_DIR, 'IPTV_Playlist_master_248.m3u'),
+)
+OUT_GZ    = os.environ.get('EPG_OUTPUT', os.path.join(BASE_DIR, 'epg.xml.gz'))
 CONTINUOUS_GUIDES = {
     'TampaBay28Plus.us': 'Tampa Bay 28+ News',
     '492874': 'CNA News and Current Affairs',
@@ -76,6 +79,15 @@ for i, line in enumerate(m3u_lines):
 
 print(f"Loaded {len(channels)} channels from master playlist.")
 
+reuters_guide_ids = {
+    ch['tvg_id']
+    for ch in channels
+    if ch['title'].strip().casefold() == REUTERS_GUIDE_TITLE.casefold()
+    and ch['tvg_id']
+}
+if not reuters_guide_ids:
+    reuters_guide_ids.add(REUTERS_GUIDE_ID)
+
 print("\n=== 3. INDEXING XMLTV SOURCES ===")
 channel_source_map = {}
 name_to_channel_id = {}
@@ -111,7 +123,7 @@ matched_count = 0
 unmatched = []
 
 for ch in channels:
-    if ch['tvg_id'] == REUTERS_GUIDE_ID:
+    if ch['title'].strip().casefold() == REUTERS_GUIDE_TITLE.casefold():
         unmatched.append(ch)
         continue
 
@@ -156,12 +168,20 @@ for guide_id, guide_title in CONTINUOUS_GUIDES.items():
 
 print("\nFetching Reuters Now schedule from Xumo...")
 reuters_programmes = fetch_reuters_programmes()
-channels_xml.append(
-    f'  <channel id={quoteattr(REUTERS_GUIDE_ID)}>\n'
-    f'    <display-name>{escape(REUTERS_GUIDE_TITLE)}</display-name>\n'
-    '  </channel>'
-)
-programmes_xml.extend(reuters_programmes)
+for guide_id in reuters_guide_ids:
+    channels_xml.append(
+        f'  <channel id={quoteattr(guide_id)}>\n'
+        f'    <display-name>{escape(REUTERS_GUIDE_TITLE)}</display-name>\n'
+        '  </channel>'
+    )
+    programmes_xml.extend(
+        programme.replace(
+            f'channel={quoteattr(REUTERS_GUIDE_ID)}',
+            f'channel={quoteattr(guide_id)}',
+            1,
+        )
+        for programme in reuters_programmes
+    )
 print(f"Loaded {len(reuters_programmes)} Reuters Now listings.")
 
 t0 = time.time()

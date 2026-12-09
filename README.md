@@ -14,6 +14,8 @@ Reuters Now uses Xumo's live schedule API, matched by its stable channel ID (`99
 
 CNA, DW English, and France 24 receive continuous fallback listings whenever their source schedules have no programme extending beyond the build time. Available detailed source listings are preserved; the fallback prevents the guide from going blank between source updates.
 
+The same builder can run on the Kodi box using `onboard_update_epg.py`. Its EPG updater service runs after Kodi startup and every six hours, generating `/storage/epg.xml.gz` from the active playlist. IPTV Simple can use that local file while GitHub continues publishing the cloud feed.
+
 ### Direct EPG Feed URL for Kodi:
 ```
 https://raw.githubusercontent.com/andyeld/cablebox-epg/release/epg.xml.gz
