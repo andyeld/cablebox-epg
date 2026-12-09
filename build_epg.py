@@ -1,7 +1,11 @@
 import os, gzip, re, time, urllib.request
 from datetime import datetime, timezone
 from xml.sax.saxutils import escape, quoteattr
-from epg_time import adjust_programme_times, generate_continuous_programmes
+from epg_time import (
+    adjust_programme_times,
+    generate_continuous_programmes,
+    has_future_programme,
+)
 from xumo_epg import (
     REUTERS_GUIDE_ID,
     REUTERS_GUIDE_TITLE,
@@ -14,6 +18,9 @@ M3U_PATH  = os.path.join(BASE_DIR, 'IPTV_Playlist_master_248.m3u')
 OUT_GZ    = os.path.join(BASE_DIR, 'epg.xml.gz')
 CONTINUOUS_GUIDES = {
     'TampaBay28Plus.us': 'Tampa Bay 28+ News',
+    '492874': 'CNA News and Current Affairs',
+    'GB1300001RX': 'DW English News and Current Affairs',
+    'GBBD1100002L5': 'France 24 News',
 }
 
 os.makedirs(CACHE_DIR, exist_ok=True)
@@ -140,18 +147,12 @@ for src_id, m3u_list in source_to_m3u.items():
         )
 
 for guide_id, guide_title in CONTINUOUS_GUIDES.items():
-    channels_xml.append(
-        f'  <channel id={quoteattr(guide_id)}>\n'
-        f'    <display-name>{escape(guide_title)}</display-name>\n'
-        '  </channel>'
-    )
-    programmes_xml.extend(
-        generate_continuous_programmes(
-            guide_id,
-            guide_title,
-            datetime.now(timezone.utc),
+    if not any(f'id={quoteattr(guide_id)}' in channel_xml for channel_xml in channels_xml):
+        channels_xml.append(
+            f'  <channel id={quoteattr(guide_id)}>\n'
+            f'    <display-name>{escape(guide_title)}</display-name>\n'
+            '  </channel>'
         )
-    )
 
 print("\nFetching Reuters Now schedule from Xumo...")
 reuters_programmes = fetch_reuters_programmes()
@@ -189,6 +190,17 @@ for fpath in source_files:
         print(f"   Error parsing {fname}: {e}")
 
 print(f"Extracted {len(programmes_xml)} programme entries in {time.time()-t0:.1f}s.")
+
+fallback_now = datetime.now(timezone.utc)
+for guide_id, guide_title in CONTINUOUS_GUIDES.items():
+    if not has_future_programme(programmes_xml, guide_id, fallback_now):
+        fallback_programmes = generate_continuous_programmes(
+            guide_id,
+            guide_title,
+            fallback_now,
+        )
+        programmes_xml.extend(fallback_programmes)
+        print(f"Added continuous fallback listings for {guide_title}.")
 
 print(f"\n=== 6. WRITING {OUT_GZ} ===")
 with gzip.open(OUT_GZ, 'wt', encoding='utf-8') as out:

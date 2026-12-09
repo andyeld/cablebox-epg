@@ -12,6 +12,8 @@ The playlist's Tampa stream is **Tampa Bay 28+ News**, a continuous local news/w
 
 Reuters Now uses Xumo's live schedule API, matched by its stable channel ID (`99951197`) and published under the playlist/XMLTV ID `ReutersNow.us`. The builder includes the seven-day schedule and removes entries repeated across overlapping API pages.
 
+CNA, DW English, and France 24 receive continuous fallback listings whenever their source schedules have no programme extending beyond the build time. Available detailed source listings are preserved; the fallback prevents the guide from going blank between source updates.
+
 ### Direct EPG Feed URL for Kodi:
 ```
 https://raw.githubusercontent.com/andyeld/cablebox-epg/release/epg.xml.gz

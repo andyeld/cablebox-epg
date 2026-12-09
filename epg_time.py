@@ -66,3 +66,32 @@ def generate_continuous_programmes(channel_id, title, now, days=14):
         )
 
     return programmes
+
+
+def has_future_programme(programmes, channel_id, now):
+    if now.tzinfo is None:
+        raise ValueError('The current time must include a timezone')
+
+    channel_attribute = f'channel={quoteattr(channel_id)}'
+    for programme in programmes:
+        if channel_attribute not in programme:
+            continue
+
+        for match in _XMLTV_TIME_ATTRIBUTE.finditer(programme):
+            if not match.group('prefix').startswith('stop='):
+                continue
+            timestamp = _XMLTV_TIMESTAMP.fullmatch(match.group('timestamp'))
+            if not timestamp:
+                raise ValueError(
+                    f'Unsupported XMLTV stop timestamp: {match.group("timestamp")}'
+                )
+
+            stop = datetime.strptime(
+                timestamp.group('datetime')
+                + (timestamp.group('timezone') or ' +0000'),
+                '%Y%m%d%H%M%S %z',
+            )
+            if stop > now.astimezone(timezone.utc):
+                return True
+
+    return False

@@ -2,7 +2,11 @@ import unittest
 from datetime import datetime, timezone
 from xml.etree import ElementTree
 
-from epg_time import adjust_programme_times, generate_continuous_programmes
+from epg_time import (
+    adjust_programme_times,
+    generate_continuous_programmes,
+    has_future_programme,
+)
 
 
 class AdjustProgrammeTimesTests(unittest.TestCase):
@@ -64,6 +68,43 @@ class AdjustProgrammeTimesTests(unittest.TestCase):
                 'Tampa Bay 28+ News',
                 datetime(2026, 12, 8),
             )
+
+    def test_detects_future_coverage_for_the_requested_channel(self):
+        programme = (
+            '<programme start="20261209000000 +0000" '
+            'stop="20261210000000 +0000" channel="CNA">'
+            '<title>CNA News</title></programme>'
+        )
+
+        self.assertTrue(
+            has_future_programme(
+                [programme],
+                'CNA',
+                datetime(2026, 12, 9, 5, tzinfo=timezone.utc),
+            )
+        )
+        self.assertFalse(
+            has_future_programme(
+                [programme],
+                'Other',
+                datetime(2026, 12, 9, 5, tzinfo=timezone.utc),
+            )
+        )
+
+    def test_detects_expired_schedule_as_missing_future_coverage(self):
+        programme = (
+            '<programme start="20261208000000 +0000" '
+            'stop="20261209000000 +0000" channel="CNA">'
+            '<title>CNA News</title></programme>'
+        )
+
+        self.assertFalse(
+            has_future_programme(
+                [programme],
+                'CNA',
+                datetime(2026, 12, 9, 5, tzinfo=timezone.utc),
+            )
+        )
 
 
 if __name__ == '__main__':
