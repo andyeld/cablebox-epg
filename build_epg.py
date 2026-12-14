@@ -38,6 +38,7 @@ SOURCES = [
     ('plex_ca.xml.gz',    'https://i.mjh.nz/Plex/ca.xml.gz'),
     ('epgtalk.xml.gz',    'https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/guide.xml.gz'),
     ('epg_us.xml.gz',     'https://epg.pw/xmltv/epg_US.xml.gz'),
+    ('epg_za.xml.gz',     'https://epg.pw/xmltv/epg_ZA.xml.gz'),
     ('epg_roku.xml.gz',   'https://i.mjh.nz/Roku/all.xml.gz'),
 ]
 

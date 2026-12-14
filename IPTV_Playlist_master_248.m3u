@@ -2,7 +2,7 @@
 
 
 #EXTINF:-1 tvg-id="5f36d726234ce10007784f2a" tvg-name="The Bob Ross Channel" channel-id="5f36d726234ce10007784f2a" tvg-logo="https://images.pluto.tv/channels/5f36d726234ce10007784f2a/colorLogoPNG.png" group-title="Entertainment",The Bob Ross Channel
-https://jmp2.uk/plu-5f36d726234ce10007784f2a.m3u8
+https://wurlcineverse.global.transmit.live/hls/678863ef58870f59fceabf94/v1/cinedigm_entertainment_corp_thebobrosschannel_1/vizio_us/latest/main/hls/playlist.m3u8
 
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6151d74593dbf246f0843f01" tvg-name="" channel-id="AccuWeatherNOW.us" tvg-logo="https://i.imgur.com/M8wbVYK.png" status="online" group-title="Weather",AccuWeather Now
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/playlist.m3u8
@@ -79,8 +79,6 @@ https://angel.btbn.tv:5443/mtmtv/streams/live.m3u8
 
 
 
-#EXTINF:-1 tvg-name="3ABN" tvg-id="465145" tvg-logo="https://3abn.org/img/3abn-ogg.png" status="online" group-title="Religion",3ABN
-https://3abn.bozztv.com/3abn2/3abn_live/smil:3abn_live.smil/playlist.m3u8
 
 
 
@@ -92,6 +90,48 @@ https://travelxp-travelxp-1-eu.rakuten.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TVJ.jm" tvg-logo="https://i.imgur.com/R4PoC3L.png" group-title="Jamaica",TVJ
 https://vod2live.univtec.com/manifest/a99a1804-dc83-411f-8c1c-b62f08cdfa59.m3u8
 
+#EXTINF:-1 tvg-name="CBC TV 8" tvg-logo="https://www.cbc.bb/wp-content/uploads/2022/09/CBC_LOGO_WAVE.png" group-title="Barbados",CBC TV 8
+https://1740288887.rsc.cdn77.org/1740288887/index.m3u8
+#EXTINF:-1 tvg-id="ZNSTV.bs@SD" tvg-logo="https://i.imgur.com/h6nC8fe.png" group-title="General",ZNS-TV
+https://zns-edge1.streamcomedia.cloud/abr_znstv13/ott_streams/playlist.m3u8
+#EXTINF:-1 tvg-name="NCN Guyana" tvg-country="GY" tvg-logo="https://ncnguyana.com/ncn_original.png" group-title="Guyana",NCN Guyana
+http://live.dreamtv.gy/live/c2eds/NCN/HLS/NCN.m3u8
+
+#EXTINF:-1 tvg-id="BizzTV.tt@SD" tvg-logo="https://i.imgur.com/UxHaJNR.png" group-title="Lifestyle",Bizz TV (1080p)
+https://stream.bizzmedia.biz/bizz_tv/index.m3u8
+#EXTINF:-1 tvg-name="Scorch TV" tvg-logo="https://www.scorchtv.com/logo-2.png" group-title="Trinidad & Tobago",Scorch TV (1080p)
+https://w6oy7x7jlxrg-hls-live.5centscdn.com/MandETV/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8
+
+#EXTINF:-1 tvg-id="GuadalupeMedia.bz@SD" tvg-name="Guadalupe Media" tvg-country="BZ" tvg-logo="https://i.imgur.com/EfaOwRE.png" group-title="Belize",Guadalupe Media (720p)
+https://streamer1.nexgen.bz/GUADALUPE_MEDIA/index.m3u8
+
+#EXTINF:-1 tvg-name="Compass TV" tvg-country="KY" tvg-logo="https://compasstv.ky/wp-content/uploads/2025/01/Compass_TV_Logo_Blue.png" group-title="Cayman Islands",Compass TV (Cayman Islands)
+https://cdn.jwplayer.com/live/broadcast/2ZRDAWMH.m3u8
+
+#EXTINF:-1 tvg-name="CBN TV" tvg-logo="https://static.wixstatic.com/media/a79bb4_69234cd7684d43fa85e3b8d0c18fe9ee~mv2.png/v1/fill/w_157,h_51,al_c,lg_1,q_85,enc_avif,quality_auto/a79bb4_69234cd7684d43fa85e3b8d0c18fe9ee~mv2.png" group-title="Caribbean",CBN TV (Caribbean)
+https://5790d294af2dc.streamlock.net/CBNVI/CBNVI/playlist.m3u8
+
+#EXTINF:-1 tvg-name="CBN Gospel" tvg-logo="https://static.wixstatic.com/media/a79bb4_69234cd7684d43fa85e3b8d0c18fe9ee~mv2.png/v1/fill/w_157,h_51,al_c,lg_1,q_85,enc_avif,quality_auto/a79bb4_69234cd7684d43fa85e3b8d0c18fe9ee~mv2.png" group-title="Caribbean",CBN Gospel (Caribbean)
+https://59d39900ebfb8.streamlock.net/ccbn/ccbn/playlist.m3u8
+
+#EXTINF:-1 tvg-name="One Caribbean TV" tvg-logo="https://onecaribbeantelevision.com/branding/horizontal-logo.png" group-title="Caribbean",One Caribbean Television (Caribbean)
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=17152&ns=8b7c62fa-17c8-414d-a102-c1b02eb18024&live=1&avod=1&hls_marker=1&site_page=https%3A%2F%2Fonecaribbeantelevision.com&site_name=One%20Caribbean%20Television&schain=octv&deviceprovider=da-v3&pod_duration=60
+
+#EXTINF:-1 tvg-name="DBS TV" tvg-logo="https://i.ibb.co/JW1n9Fs/Screenshot-20230804-135924.jpg" group-title="St. Lucia",DBS TV (St. Lucia)
+https://stream.dbstvstlucia.com/hls/dbstv_main.m3u8
+#EXTINF:-1 tvg-name="Nevis Television" tvg-logo="https://i.imgur.com/u76GqAi.png" group-title="St. Kitts & Nevis",Nevis Television (St. Kitts)
+https://media.slactech.com:1936/NTvDirect/ngrp:NTvDirect_all/playlist.m3u8
+
+
+
+
+
+
+
+
+#EXTINF:-1 tvg-id="PointeTV.ag@SD" tvg-logo="https://i.ibb.co/7tyD2kr/IMG-20240421-154850.jpg" group-title="General",Pointe TV
+https://tv.pointville.ag/hls/mystream.m3u8
+
 
 
 
@@ -100,13 +140,13 @@ https://cdnstack.internetmultimediaonline.org/ln24/ln24.stream/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-name="ZIZ TV" tvg-id="ZIZTV.kn" tvg-logo="https://i.imgur.com/fB09i6X.png" group-title="General",ZIZ TV
+#EXTINF:-1 tvg-name="ZIZ TV" tvg-id="ZIZTV.kn" tvg-logo="https://i.imgur.com/fB09i6X.png" group-title="St. Kitts & Nevis",ZIZ TV (St. Kitts)
 https://media.slactech.com:1936/ZIZDirect/ZIZDirect/playlist.m3u8
+#EXTINF:-1 tvg-id="NBCTV.pg" tvg-logo="https://www.nbc.com.pg/apple-touch-icon.png" group-title="Papua New Guinea",NBC PNG
+https://205444.global.ssl.fastly.net/64ee8a084b935f9f8a6f8825/live_ab333a6093bc11eeb89fbd81423485b7/index.fmp4.m3u8
 
 
 
-#EXTINF:-1 tvg-name="Caribbean Hot 7 TV" tvg-id="CaribbeanHot7TV.lc" tvg-logo="https://i.ibb.co/sjTS4xD/logo116x90-2.png" group-title="General",Caribbean Hot 7 TV 
-https://586a9edea75f1.streamlock.net/caribbeanhot7tv/ch7-1.stream/playlist.m3u8|user-agent=vlc|
 
 #EXTINF:-1 tvg-id="c7254defc71c54e170206329d0d55c43" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3700005GP_20260916T005112SQUARE.png",BBC Drama Classics
 https://linear-938.frequency.stream/mt/vizio/938/hls/master/playlist.m3u8
@@ -133,6 +173,8 @@ https://cda7bae2.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW
 
 #EXTINF:-1 tvg-id="3269" tvg-logo="https://i.imgur.com/6NyFLAm.png" group-title="Education;Kids",ABC Me
 https://c.mjh.nz/abc-me.m3u8
+#EXTINF:-1 tvg-id="464755" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/boomerang-us.png" group-title="Kids",Boomerang
+http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
 
 
 
@@ -141,13 +183,9 @@ https://xumo-xumoent-vc-105-z0vpm.fast.nbcuni.com/live/master.m3u8
 
 
 
-#EXTINF:-1 tvg-name="PixL TV" tvg-id="I388.70113.gracenote.com" tvg-logo="https://i.imgur.com/ysRh3Nl.png",PixL TV
-https://frndlymsl.akamaized.net/hls/live/2006426/pixlmsl/pixlmsl/playlist.m3u8?hdnts=st=1606053234~exp=3216054041~acl=*~hmac=208d261d9f98d76a5ac30aa2ce51751f88ee50cfc24812b7cbea8b0397489a07
 
 
 
-#EXTINF:-1 tvg-name="My Madison" tvg-id="WISCDT2.us" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tvw-us.png" group-title="USA",My Madison TV
-https://ad-playlistserver.aws.syncbak.com/playlist/13613390/master.m3u8?access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6IkdyYXkyMDE2MDgyOSJ9.eyJtaWQiOjEzNjEzMzkwLCJtZDUiOiI2Y2M5MzczYjIxZWIwNzQ4ZDA0YTRlYzYyMjU2YjBhMiIsImlhdCI6MTQ5NzM4MTU5NywiaXNzIjoiU3luY2JhayIsInN1YiI6IkdyYXkifQ.qJPiMCbnGjAn9wgPrGjVl3M9Xfc4CVSyoZTZ5OH-1jo
 
 
 
@@ -232,24 +270,26 @@ https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-gbnewsnz-sa
 
 
 
-#EXTINF:-1 tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/CB785AB7-11EB-4400-92B9-521C4D9C5838/3-1x1.png" tvg-id="ReutersNow.us" group-title="LocalNow🇺🇸: News And Opinion",Reuters Now
+#EXTINF:-1 tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/CB785AB7-11EB-4400-92B9-521C4D9C5838/3-1x1.png" tvg-id="647f8d22a2fc3fadb4721685-5eea71d65252710041e0ccbc" group-title="LocalNow🇺🇸: News And Opinion",Reuters Now
 https://s9host4.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config11/playlist.m3u8?ads.cdnhost=s9host4.localnow.api.cms.amdvids.com&ads.playbackid=CB785AB7-11EB-4400-92B9-521C4D9C5838&ads.n1=rule_id&ads.v1=E7BB7BA1-D932-4E65-BD9F-93731E6E87C5-1714063241&ads.n3=qp_content_id&ads.v3=CB785AB7-11EB-4400-92B9-521C4D9C5838&ads.n4=content_name&ads.v4=Reuters%20Now&ads.n21=url&ads.v21=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n22=channel_id&ads.v22=CB785AB7-11EB-4400-92B9-521C4D9C5838&ads.n23=app_store_url&ads.v23=&ads.n24=channel_ext_id&ads.v24=&ads.n25=did&ads.v25=&ads.n26=cust_devicename&ads.v26=desktop_web&ads.n27=content_custom_2_param&ads.v27=AMDB013535&ads.n28=channel_title&ads.v28=Reuters%20Now&ads.n29=channel_genre&ads.v29=News%20And%20Opinion&ads.n30=w&ads.v30=1920&ads.n31=content_provider&ads.v31=reuters-now&ads.n32=app_bundle&ads.v32=&ads.n33=channel_rating&ads.v33=TV-PG&ads.n34=content_custom_1_param&ads.v34=CB785AB7-11EB-4400-92B9-521C4D9C5838&ads.n35=pos&ads.v35=midroll&ads.n36=app_version&ads.v36=0.0.0&ads.n37=network_name&ads.v37=reuters-now&ads.n38=h&ads.v38=1080&ads.n39=channel_name&ads.v39=Reuters%20Now&ads.n40=channel_company_id&ads.v40=AMDP500549&ads.n41=ua&ads.v41=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n42=channel_language&ads.v42=en&ads.n43=device_type&ads.v43=&ads.n44=content_producer_name&ads.v44=Reuters%20News%20&%20Media%20INC&ads.n45=ifa_type&ads.v45=&ads.n46=us_privacy&ads.v46=1YNY&ads.n47=app_name&ads.v47=&ads.n48=device_model&ads.v48=&ads.n49=content_type&ads.v49=channel&ads.n50=ip&ads.v50=181.215.195.227&ads.n51=dnt&ads.v51=&ads.n52=channel_corp&ads.v52=Reuters%20News%20&%20Media%20INC&ads.n53=content_livestream&ads.v53=1&ads.n54=device_make&ads.v54=&ads.n55=content_custom_3_param&ads.v55=channel&ads.n56=channel_brand_id&ads.v56=AMDB013535
 
 
 
-#EXTINF:-1 tvg-name="Global Edmonton HDTV.ca" tvg-id="I68.15993.schedulesdirect.org" tvg-logo="https://d1yjjnpx0p53s8.cloudfront.net/styles/logo-thumbnail/s3/0017/2887/brand.gif?itok=WPjb6aOq" group-title="World News",Global News
+#EXTINF:-1 tvg-name="Global Edmonton HDTV.ca" tvg-id="470488" tvg-logo="https://d1yjjnpx0p53s8.cloudfront.net/styles/logo-thumbnail/s3/0017/2887/brand.gif?itok=WPjb6aOq" group-title="World News",Global News
 https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/.m3u8
 
 
 
 #EXTINF:-1 tvg-name="CBC News Network.ca" tvg-id="I502.10094.schedulesdirect.org" tvg-logo="https://i.imgur.com/SjTdhvJ.png" group-title="News & Opinion",CBC News Network
 #https://apollo.production-public.tubi.io/live/ac-cbc2.m3u8
-https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991276
+https://aka-live1050.delivery.roku.com/0c24a9ef-e9c3-485c-bf68-3f1ae5ef3e85/t2-origin/out/v1/live.m3u8
 
 
 
 #EXTINF:-1 tvg-name="NHK_World" tvg-id="I513.59155.schedulesdirect.org" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/nhk-world-japan-int.png" group-title="World News",NHK World TV
-https://cdn.pishow.tv/ott/live/455/master.m3u8
+https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
+#EXTINF:-1 tvg-name="SABC News" tvg-id="422394" tvg-logo="https://epg.pw/media/images/epg/2025/04/06/20250406040802632425_72.png" group-title="World News",SABC News
+https://sabconetanw.cdn.mangomolo.com/news/smil:news.stream.smil/master.m3u8
 
 
 
@@ -314,9 +354,6 @@ https://xumo-drct-nbcnn-ir8ze.fast.nbcuni.com/live/master.m3u8
 
 
 
-#EXTINF:-1 tvg-name="MSNBC" tvg-id="I356.64241.schedulesdirect.org" tvg-logo="https://i.imgur.com/kGUR6NE.png",MSNBC
-#https://v1.thetvapp.to/hls/MSNBC/index.m3u8
-http://41.205.93.154/MSNBC/index.m3u8
 
 
 
@@ -516,8 +553,6 @@ https://castus-vod-dev.s3.amazonaws.com/vod_clients/kvcr/live/ch1/video.m3u8
 
 
 
-#EXTINF:-1, tvg-name="Pop (East).us" tvg-id="Pop (East).us" tvg-logo="https://i.imgur.com/85uUcGU.png", Pop US
-http://cord-cutter.net:8080/hq3y4G/234247/20976?checkedby:alliptvlinks.com
 
 
 
@@ -541,9 +576,6 @@ https://dai.google.com/linear/hls/event/MdbYPXWRStmMq1DaQhsBUw/master.m3u8
 
 
 
-#EXTINF:-1 tvg-name="" channel id="pluto-5e1f7e089f23700009d66303" tvg-id="5e1f7e089f23700009d66303" tvg-logo="https://images.pluto.tv/channels/5e1f7e089f23700009d66303/colorLogoPNG.png" group-title="24/7 Channels",COPS
-#https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5e1f7e089f23700009d66303/master.m3u8?advertisingId=&appName=web&appStoreUrl=&appVersion=DNT&app_name=&architecture=&buildVersion=&deviceDNT=0&deviceId=5e1f7e089f23700009d66303&deviceLat=&deviceLon=&deviceMake=web&deviceModel=web&deviceType=web&deviceVersion=DNT&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false&sid=367&terminate=false&userId=
-https://a7d6af1c184e465db4f39316a5181c1f.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/RakutenTV-eu_COPS/playlist.m3u8
 
 
 
@@ -710,8 +742,6 @@ https://mytime-tcl.amagi.tv/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-name="HBO Signature East HD" tvg-id="I406.74450.schedulesdirect.org" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hd/hbo-signature-hd-us.png",HBO SIGNATURE 
-http://cord-cutter.net:8080/hq3y4G/234247/9266?checkedby:alliptvlinks.com
 
 
 
@@ -850,18 +880,12 @@ https://d3c1w351ahk83d.cloudfront.net/scheduler/scheduleMaster/416.m3u8
 
 
 
-#EXTINF:-1 tvg-name="BBC Two" tvg-id="I656.50523.schedulesdirect.org" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-two-uk.png" group-title="General",BBC Two HD 
-https://streamer.nexyl.uk/69ef899e-8ca9-4537-9f1a-fe8b4216afbb.m3u8
 
 
 
-#EXTINF:-1 tvg-name="BBC Three"tvg-id="BBC Three.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-three-uk.png" group-title="General",BBC Three HD 
-https://streamer.nexyl.uk/39290a19-b8dd-43ea-b8dc-081c37790f24.m3u8
 
 
 
-#EXTINF:-1 tvg-name="BBC Four" tvg-id="I109.20684.schedulesdirect.org" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-four-uk.png" group-title="Culture;Documentary",BBC Four UK 
-https://streamer.nexyl.uk/48559ccd-6400-457d-8acc-06b9e24c2ed8.m3u8
 
 
 #EXTINF:-1 tvg-name="" tvg-id="6a1610bebdf296985fd95603-6348adc71159f6a5ce819b85" tvg-logo="https://images.pluto.tv/channels/615b8ec39e878900073f419a/colorLogoPNG.png" group-title="Home",Antiques Road Trip
@@ -1071,8 +1095,6 @@ https://jmp2.uk/plu-563a970aa1a1f7fe7c9daad7.m3u8
 
 
 
-#EXTINF:-1 tvg-name="" tvg-id="Explore.us" channel-id="PlutoTVExplore.us" tvg-logo="https://images.pluto.tv/channels/5ad9b8551b95267e225e59c1/colorLogoPNG.png" group-title="Documentary",Explore
-https://jmp2.uk/plu-5ad9b8551b95267e225e59c1.m3u8
 
 
 
@@ -1106,8 +1128,6 @@ https://jmp2.uk/plu-633354b63df9700007f6a1b7.m3u8
 
 
 
-#EXTINF:-1 tvg-name="" tvg-id="I25.90852.schedulesdirect.org" tvg-logo="https://play-lh.googleusercontent.com/g7K2KCxcNoOV4bgerqP5yDmRpBImqMGcV99Zvd9vYOQ-v6zDj9f_gyU0EaE5OM2yBrU" group-title="Movies",AMC
-https://jmp2.uk/plu-62f2ce24f328e00007e7f55a.m3u8
 
 
 
@@ -1161,8 +1181,6 @@ https://jmp2.uk/plu-5f4d878d3d19b30007d2e782.m3u8
 
 
 
-#EXTINF:-1 tvg-id="I553.11160.schedulesdirect.org" tvg-name="" channel-id="5cb0cae7a461406ffe3f5213" status="online" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/the-movie-channel-us.png",The Movie Channel East
-https://jmp2.uk/plu-5cb0cae7a461406ffe3f5213.m3u8
 
 
 
@@ -1254,3 +1272,25 @@ https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
 
 #EXTINF:-1 channel-id="pluto-645e7828e1979c00087b75b4" tvg-id="GBBA33000557H" tvg-logo="https://images.pluto.tv/channels/645e7828e1979c00087b75b4/colorLogoPNG.png" group-title="Movies" , MovieSphere by Lionsgate
 https://jmp2.uk/plu-64a3d96f060e830008af6745.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/paramount-network-us.png" tvg-id="464882" group-title="Entertainment",Paramount Network
+http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/we-tv-us.png" tvg-id="464955" group-title="Entertainment",WE tv
+http://23.237.104.106:8080/USA_WE_TV/index.m3u8
+#EXTINF:-1 tvg-id="I279.70387.schedulesdirect.org" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/oprah-winfrey-network-us.png" group-title="Entertainment",OWN
+http://23.237.104.106:8080/USA_OWN/index.m3u8
+#EXTINF:-1 tvg-id="I416.111055.schedulesdirect.org" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hgtv-us.png" group-title="Lifestyle",HGTV
+https://mediapackage-sky-hgtv-source.fullscreen.nz/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/starz-comedy-us.png" tvg-id="464979" group-title="Comedy",Starz Comedy
+http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
+#EXTINF:-1 tvg-id="66c638726838ee00085ac20d" tvg-logo="https://images.pluto.tv/channels/66c638726838ee00085ac20d/colorLogoPNG.png" group-title="Sci-Fi",Andromeda
+https://jmp2.uk/plu-66c638726838ee00085ac20d.m3u8|user-agent=vlc
+#EXTINF:-1 tvg-id="69d7ebff029c431826bd328e" tvg-logo="https://images.pluto.tv/channels/69d7ebff029c431826bd328e/colorLogoPNG.png" group-title="Sci-Fi",Battlestar Galactica
+https://jmp2.uk/plu-69d7ebff029c431826bd328e.m3u8|user-agent=vlc
+#EXTINF:-1 tvg-id="CA13000084U" group-title="Documentary",PBS Travel
+https://d3hqevbyoxtkoi.cloudfront.net/PBS_Travel.m3u8
+#EXTINF:-1 tvg-id="CAAJ3400016J9" group-title="Lifestyle",The Design Network
+https://amg00441-amg00441c1-rakuten-us-6050.playouts.now.amagi.tv/playlist/amg00441-thedesignnetworkllcfast-thedesignnetwork-rakutenus/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://assets.theexplorers.com/img/logo.png" group-title="Documentary",The Explorers
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/american-heroes-channel-us.png" group-title="Documentary",American Heroes Channel
+http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8
