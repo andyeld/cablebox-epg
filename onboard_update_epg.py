@@ -57,38 +57,15 @@ players = kodi_rpc('Player.GetActivePlayers')
 if not isinstance(players, list):
     raise RuntimeError('Kodi returned an invalid active-player list')
 
+clear_epg_scan_markers()
 if players:
-    clear_epg_scan_markers()
     print('Playback is active; guide refresh markers cleared without interrupting playback.')
-    notification_message = (
-        f'EPG updated: {len(build_result["programmes_xml"])} listings. '
-        'Playback continues; guide entries refresh on demand.'
-    )
 else:
-    kodi_rpc('Addons.SetAddonEnabled', {
-        'addonid': 'pvr.iptvsimple',
-        'enabled': False,
-    })
-    time.sleep(2)
-    clear_epg_scan_markers()
-    last_error = None
-    for _ in range(30):
-        try:
-            kodi_rpc('Addons.SetAddonEnabled', {
-                'addonid': 'pvr.iptvsimple',
-                'enabled': True,
-            })
-            last_error = None
-            break
-        except (OSError, TimeoutError) as error:
-            last_error = error
-            time.sleep(2)
-    if last_error:
-        raise RuntimeError('Could not re-enable IPTV Simple after guide refresh') from last_error
-    print('IPTV Simple reloaded from the freshly generated local guide.')
-    notification_message = (
-        f'EPG updated: {len(build_result["programmes_xml"])} listings are ready.'
-    )
+    print('IPTV Simple left running; it picks up the new guide on its hourly playlist refresh.')
+notification_message = (
+    f'EPG updated: {len(build_result["programmes_xml"])} listings. '
+    'Guide refreshes automatically within the hour.'
+)
 
 kodi_rpc('GUI.ShowNotification', {
     'title': 'EPG Updated',
