@@ -25,8 +25,10 @@ https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.st
 
 
 
-#EXTINF:-1 channel-id="samsung-CAAJ3400007TS" tvg-id="CAAJ3400007TS" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ3400007TS_20220330T044350SQUARE.png_20220330044351.png" group-title="Nature & History" , WeatherSpy
-https://jukin-weatherspy-2-in.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="465272" tvg-name="The Weather Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/weather-channel-us.png" group-title="Weather",The Weather Channel
+https://a-cdn.klowdtv.com/live2/theweatherchannel_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-5f0ff266d71dcb00449ec030" tvg-name="WeatherSpy" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ3400007TS_20220330T044350SQUARE.png_20220330044351.png" group-title="Nature & History" , WeatherSpy
+https://d12gab6t5iutxf.cloudfront.net/playlist.m3u8
 
 
 
@@ -49,11 +51,11 @@ https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/a9
 
 
 
-#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-656fb850cb7e8e6a9bc3f36e" tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/11F7EC73-20B1-4BF8-BDB1-FAA2B48AC5DF/3-1x1.png" tvg-id="6a1610bebdf296985fd95603-656fb850cb7e8e6a9bc3f36e" group-title="LocalNow🇺🇸: New on Local Now",Popular Science
-https://s8host3.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config10/acTVe-powder-ono/playlist.m3u8?ads.cdnhost=s8host3.localnow.api.cms.amdvids.com&ads.playbackid=11F7EC73-20B1-4BF8-BDB1-FAA2B48AC5DF&ads.n1=rule_id&ads.v1=E7BB7BA1-D932-4E65-BD9F-93731E6E87C5-1714063241&ads.n3=qp_content_id&ads.v3=11F7EC73-20B1-4BF8-BDB1-FAA2B48AC5DF&ads.n4=content_name&ads.v4=Popular%20Science&ads.n21=ua&ads.v21=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n22=ip&ads.v22=181.215.195.227&ads.n23=device_model&ads.v23=&ads.n24=content_producer_name&ads.v24=acTVe%20Action%20Sports%2C%20LLC&ads.n25=channel_name&ads.v25=Popular%20Science&ads.n26=content_provider&ads.v26=powder&ads.n27=channel_language&ads.v27=English&ads.n28=ifa_type&ads.v28=&ads.n29=pos&ads.v29=midroll&ads.n30=us_privacy&ads.v30=1YNY&ads.n31=url&ads.v31=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n32=channel_id&ads.v32=11F7EC73-20B1-4BF8-BDB1-FAA2B48AC5DF&ads.n33=h&ads.v33=1080&ads.n34=content_custom_3_param&ads.v34=channel&ads.n35=channel_genre&ads.v35=Documentary%2CScience&ads.n36=w&ads.v36=1920&ads.n37=device_type&ads.v37=&ads.n38=content_livestream&ads.v38=1&ads.n39=channel_rating&ads.v39=TV-PG&ads.n40=app_bundle&ads.v40=&ads.n41=did&ads.v41=&ads.n42=app_version&ads.v42=0.0.0&ads.n43=cust_devicename&ads.v43=desktop_web&ads.n44=channel_brand_id&ads.v44=AMDB013424&ads.n45=app_name&ads.v45=&ads.n46=network_name&ads.v46=powder&ads.n47=app_store_url&ads.v47=&ads.n48=channel_corp&ads.v48=acTVe%20Action%20Sports%2C%20LLC&ads.n49=dnt&ads.v49=&ads.n50=channel_ext_id&ads.v50=&ads.n51=content_custom_1_param&ads.v51=11F7EC73-20B1-4BF8-BDB1-FAA2B48AC5DF&ads.n52=content_type&ads.v52=channel&ads.n53=device_make&ads.v53=&ads.n54=channel_title&ads.v54=Popular%20Science&ads.n55=content_custom_2_param&ads.v55=AMDB013424&ads.n56=channel_company_id&ads.v56=AMDP500526
 
 
 
+#EXTINF:-1 tvg-name="Curiosity Now" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/Curiosity%20Now/LG_800X200.png" group-title="Documentary",Curiosity Now
+https://eafbca58.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/U2VsZWN0VFZfQ3VyaW9zaXR5Tk9XVVNfSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="465386" tvg-logo="https://i.imgur.com/ltFBrrj.png" group-title="Religious",The Word Network 
 https://clouditize.piksel.tech/hls/live/2043070/ClouditizeStream1/playlist.m3u8
 
@@ -167,6 +169,8 @@ https://s5host5.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b
 #EXTINF:-1 tvg-id="469150" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/us-local/7-news-miami-wsvn-us.png",WSVN 7 News Miami FL
 https://dai2-playlistserver.aws.syncbak.com/cpl/20359441/dai2v5/1.0/7b2264657669636554797065223a387d/master.m3u8?access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6IjIwMTYwNDAxIn0.eyJtaWQiOiIyMDM1OTQ0MSIsImNpZCI6MjA5MzAsInNpZCI6ODYzLCJtZDUiOiI2NDVlOGI4YzNlZjVjNjIzMWZmZDBmMjQ2YjM2NWNhNSIsImlhdCI6MTY4MTQyMDM2MSwiaXNzIjoiU3luY2JhayAoVEcpIn0.z6s98foBqaIqJNlYcAcqkgFbgL5xw_oO7KK0S38E6z0&platform=web
 
+#EXTINF:-1 tvg-name="WGN America" tvg-id="468698" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/wgn-america-us.png" group-title="Entertainment",WGN America
+http://23.237.104.106:8080/USA_WGN/index.m3u8
 #EXTINF:-1 tvg-name="News 12 Long Island" tvg-id="6a1610bebdf296985fd95603-5fc6f3a62b6f7b002e77ffaa" tvg-logo="https://i.imgur.com/oCpRBJ8.jpg" group-title="USA",News 12 New York
 https://cda7bae2.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fTmV3czEyTmV3WW9ya19ITFM/playlist.m3u8
 
@@ -756,7 +760,7 @@ https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playli
 
 
 #EXTINF:-1 tvg-name="Red Bull TV" tvg-id="GBBD2300003IK" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/red-bull-tv-int.png" group-title="Sports",Red Bull TV
-https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8
+https://0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-644-WORBUSENFAST-LG_US/644/lgtv/hls/master/playlist.m3u8
 
 
 
@@ -1132,7 +1136,7 @@ https://jmp2.uk/plu-633354b63df9700007f6a1b7.m3u8
 
 
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6245d867ddf1ba983d5b8bf8" tvg-name="" tvg-logo="https://i.imgur.com/f0FtDEI.png" group-title="Crime",Court TV
-https://jmp2.uk/plu-5dae0b4841a7d0000938ddbd.m3u8
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8
 
 
 
@@ -1266,7 +1270,7 @@ https://jmp2.uk/plu-60d39387706fe50007fda8e8.m3u8
 
 
 #EXTINF:-1 tvg-name="" tvg-id="I559.109784.schedulesdirect.org" tvg-logo="https://i.imgur.com/5pMo7dL.png" group-title="Sports",Real Madrid TV
-https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
+https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
 
 
 
@@ -1278,17 +1282,15 @@ http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
 http://23.237.104.106:8080/USA_WE_TV/index.m3u8
 #EXTINF:-1 tvg-id="I279.70387.schedulesdirect.org" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/oprah-winfrey-network-us.png" group-title="Entertainment",OWN
 http://23.237.104.106:8080/USA_OWN/index.m3u8
-#EXTINF:-1 tvg-id="I416.111055.schedulesdirect.org" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hgtv-us.png" group-title="Lifestyle",HGTV
-https://mediapackage-sky-hgtv-source.fullscreen.nz/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/starz-comedy-us.png" tvg-id="464979" group-title="Comedy",Starz Comedy
 http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
 #EXTINF:-1 tvg-id="66c638726838ee00085ac20d" tvg-logo="https://images.pluto.tv/channels/66c638726838ee00085ac20d/colorLogoPNG.png" group-title="Sci-Fi",Andromeda
 https://jmp2.uk/plu-66c638726838ee00085ac20d.m3u8|user-agent=vlc
 #EXTINF:-1 tvg-id="69d7ebff029c431826bd328e" tvg-logo="https://images.pluto.tv/channels/69d7ebff029c431826bd328e/colorLogoPNG.png" group-title="Sci-Fi",Battlestar Galactica
 https://jmp2.uk/plu-69d7ebff029c431826bd328e.m3u8|user-agent=vlc
-#EXTINF:-1 tvg-id="CA13000084U" group-title="Documentary",PBS Travel
+#EXTINF:-1 tvg-id="CA13000084U" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA13000084U_20260929T044648SQUARE.png" group-title="Documentary",PBS Travel
 https://d3hqevbyoxtkoi.cloudfront.net/PBS_Travel.m3u8
-#EXTINF:-1 tvg-id="CAAJ3400016J9" group-title="Lifestyle",The Design Network
+#EXTINF:-1 tvg-id="CAAJ3400016J9" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ3400016J9_20260421T140420SQUARE.png" group-title="Lifestyle",The Design Network
 https://amg00441-amg00441c1-rakuten-us-6050.playouts.now.amagi.tv/playlist/amg00441-thedesignnetworkllcfast-thedesignnetwork-rakutenus/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://assets.theexplorers.com/img/logo.png" group-title="Documentary",The Explorers
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
