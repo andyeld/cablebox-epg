@@ -1,12 +1,12 @@
-name: Generate Daily EPG
+name: Generate EPG
 
 on:
   push:
     branches:
       - main
   schedule:
-    # Run daily at 08:00 UTC (3:00 AM EST)
-    - cron: '0 8 * * *'
+    # Run every 6 hours at minute 0 UTC
+    - cron: '0 */6 * * *'
   workflow_dispatch:
 
 permissions:
